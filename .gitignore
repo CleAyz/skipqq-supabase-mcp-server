@@ -1,0 +1,15 @@
+# Environment and secrets (never commit keys)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local MCP config with secrets (if created in this repo)
+.cursor/mcp.json
+
+# Dependencies and build
+node_modules/
+
+# OS and editor
+.DS_Store
+*.log
